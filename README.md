@@ -6,7 +6,7 @@
 
 One line of comedy about Wi-Fi passwords. The network is called "FBI Surveillance Van", the password is "nice_try" — and the name worked a little too well: the neighbors stopped asking, and honestly, so did the FBI.
 
-The program writes exactly one line (126 characters, inside the 1–140 gate) to `/output/entry.txt`:
+The program writes exactly one line (125 characters, inside the 1–140 gate) to `/output/entry.txt`:
 
 > Our Wi-Fi is called 'FBI Surveillance Van', password 'nice_try' — the neighbors stopped asking, and honestly, so did the FBI.
 
